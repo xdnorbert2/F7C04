@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HangPont Audio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="hangeszkozok.css">
+</head>
+
+<body class="bg-light">
+
+    <!-- ── NAVIGÁCIÓ ──────────────────────────────────────────────────────── -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="hangeszkozok.html">HangPont Audio</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Navigáció váltása">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a href="#fooldal" class="nav-link">Főoldal</a></li>
+                        <li class="nav-item"><a href="#lekerdezes" class="nav-link">Lekérdezés</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link disabled">Új tétel</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ── FŐOLDAL SZEKCIÓ ────────────────────────────────────────────── -->
+        <section id="fooldal" class="hos-szekcio position-relative min-vh-100 d-flex align-items-center justify-content-center">
+            <div class="hos-hatter"></div>
+            <div class="hos-reteg"></div>
+            <div class="hos-tartalom container text-center text-white">
+                <h1 class="display-4 fw-bold">Hangeszközök nyilvántartása</h1>
+            </div>
+        </section>
+
+        <!-- ── LEKÉRDEZÉS SZEKCIÓ ─────────────────────────────────────────── -->
+        <section id="lekerdezes" class="py-5 text-center position-relative min-vh-100 d-flex flex-column justify-content-center">
+            <div class="container">
+                <h2 class="mb-4">Elérhető hangeszközök</h2>
+                <div id="termekek-kontener" class="row g-4"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ── FOOTER ─────────────────────────────────────────────────────────── -->
+    <footer class="bg-white text-center py-4 border-top">
+        <div class="container">
+            <p class="text-muted mb-0">&copy; 2027 HangPont Audio</p>
+        </div>
+    </footer>
+
+    <!-- ── SCRIPTEK ───────────────────────────────────────────────────────── -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.min.js"></script>
+    <script src="hangeszkozok.js"></script>
+</body>
+
+</html>
